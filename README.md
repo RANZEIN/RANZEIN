@@ -16,75 +16,10 @@
 
 <br/>
 
-### 👋 About Me
-
-> I'm **RANZDHIKA (RANZEIN)** — a **Software Developer**, **UI Engineer**, and **UI/UX Designer** with a deep passion for crafting clean, functional, and delightful user experiences.
-
-<table>
-  <tr>
-    <td width="56%" valign="top">
-      <p>
-        🎓 <strong>Education</strong><br/>
-        <sub>Computer Science — <strong>Telkom University</strong></sub>
-      </p>
-      <p>
-        🏢 <strong>Current Roles</strong><br/>
-        <sub>UI Engineer <strong>@syaamilgroup</strong> · VP of Product Design <strong>@abbasidcorp</strong></sub>
-      </p>
-      <p>
-        📍 <strong>Based In</strong><br/>
-        <sub>Bandung, Indonesia</sub>
-      </p>
-      <p>
-        ♥️ <strong>Beyond Code</strong><br/>
-        <sub>Exploring new places &amp; sharing UI/UX + Frontend insights on <a href="https://instagram.com/ranzdhika"><strong>Instagram</strong></a></sub>
-      </p>
-    </td>
-    <td width="44%" valign="top">
-
-```ts
-const ranzdhika = {
-  role: ["UI Engineer", "VP Product Design"],
-  focus: [
-    "Design Systems & UI/UX",
-    "Full-Stack Web & SaaS",
-    "Flutter & Kotlin Mobile",
-    "MQL5 Trading Bots",
-  ],
-  location: "Bandung, ID",
-};
-```
-
-  </td>
-  </tr>
-</table>
-
-<br/>
-
-### ⚡ What I Build
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎨 UI Engineering &amp; Design</strong><br/>
-      <sub>Design systems, analytics dashboards, micro-interactions, &amp; Figma-to-production code with clean visual hierarchy.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>🌐 Full-Stack Web &amp; SaaS</strong><br/>
-      <sub>Multi-product SaaS platforms, CMS, e-commerce, &amp; payment webhook integrations (Midtrans / Xendit).</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📱 Mobile &amp; Cross-Platform</strong><br/>
-      <sub>Cross-platform apps with Flutter (BLoC, Firebase, Very Good Analysis) &amp; Native Android apps with Kotlin.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>⚙️ Backend, APIs &amp; Automation</strong><br/>
-      <sub>RESTful APIs in Laravel (Sanctum, Spatie RBAC), Go (Gin), &amp; Python (Flask), Node.js Discord bots, &amp; MQL5 trading bots.</sub>
-    </td>
-  </tr>
-</table>
+<!-- Bento About & Focus -->
+<div align="center">
+  <img src="./assets/about-card.svg?v=1" width="100%" alt="About RANZDHIKA &amp; What I Build"/>
+</div>
 
 <br/>
 
