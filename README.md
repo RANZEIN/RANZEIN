@@ -13,7 +13,7 @@ I'm **RANZEIN** (Muhammad Andhika Rahmani) — a **UI/UX Designer**, **Full-Stac
 * ⚙️ **Backend & API Developer** — Laravel (PHP), Golang (Gin), & Python (Flask)
 * 🤖 **Algorithmic Trading Enthusiast** — MQL5 Expert Advisors for MetaTrader 5
 * 💻 Committed to writing clean, maintainable, and efficient code
-* 💁🏻 Sharing insights, apps, and tips on UI/UX Design & Frontend Development on [Instagram](https://instagram.com/randhiikaaa)
+* 💁🏻 Sharing insights, apps, and tips on UI/UX Design & Frontend Development on [Instagram](https://instagram.com/ranzdhika)
 
 ---
 
@@ -79,7 +79,7 @@ I'm **RANZEIN** (Muhammad Andhika Rahmani) — a **UI/UX Designer**, **Full-Stac
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/randhiikaaa)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ranzdhika)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-andhika-rahmani/)
 [![Behance](https://img.shields.io/badge/Behance-%23191919?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/ranzein)
 [![Email](https://img.shields.io/badge/Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranzdhika@gmail.com)
