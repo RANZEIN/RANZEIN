@@ -18,14 +18,46 @@
 
 ### 👋 About Me
 
-I'm **RANZDHIKA (RANZEIN)**, a **Software Developer**, **UI Engineer**, and **UI/UX Designer** with a deep passion for creating beautiful and functional user experiences. 🚀 I'm a **Computer Science graduate from Telkom University** 🎓📚, currently building innovative web, SaaS, and mobile products as **UI Engineer @syaamilgroup** and **VP of Product Design @abbasidcorp** in Bandung, Indonesia.
+> I'm **RANZDHIKA (RANZEIN)** — a **Software Developer**, **UI Engineer**, and **UI/UX Designer** with a deep passion for crafting clean, functional, and delightful user experiences.
 
-* 🎨 **UI/UX Designer & UI Engineer** — crafting clean design systems, dashboards, & interactive interfaces
-* 💻 **Full-Stack Web & SaaS Developer** — React, Next.js, TypeScript, Laravel, Go, & Python
-* 📱 **Mobile App Developer** — building cross-platform apps with Flutter & Native Android (Kotlin)
-* 🤖 **Algorithmic Trading Enthusiast** — developing MQL5 Expert Advisors for MetaTrader 5
-* ♥️ Passionate about exploring new places
-* 💁🏻 Sharing insights, apps, and tips on UI/UX Design and Frontend Development on [Instagram](https://instagram.com/ranzdhika)
+<table>
+  <tr>
+    <td width="56%" valign="top">
+      <p>
+        🎓 <strong>Education</strong><br/>
+        <sub>Computer Science — <strong>Telkom University</strong></sub>
+      </p>
+      <p>
+        🏢 <strong>Current Roles</strong><br/>
+        <sub>UI Engineer <strong>@syaamilgroup</strong> · VP of Product Design <strong>@abbasidcorp</strong></sub>
+      </p>
+      <p>
+        📍 <strong>Based In</strong><br/>
+        <sub>Bandung, Indonesia</sub>
+      </p>
+      <p>
+        ♥️ <strong>Beyond Code</strong><br/>
+        <sub>Exploring new places &amp; sharing UI/UX + Frontend insights on <a href="https://instagram.com/ranzdhika"><strong>Instagram</strong></a></sub>
+      </p>
+    </td>
+    <td width="44%" valign="top">
+
+```ts
+const ranzdhika = {
+  role: ["UI Engineer", "VP Product Design"],
+  focus: [
+    "Design Systems & UI/UX",
+    "Full-Stack Web & SaaS",
+    "Flutter & Kotlin Mobile",
+    "MQL5 Trading Bots",
+  ],
+  location: "Bandung, ID",
+};
+```
+
+  </td>
+  </tr>
+</table>
 
 <br/>
 
