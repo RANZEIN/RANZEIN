@@ -18,12 +18,14 @@
 
 ### 👋 About Me
 
-> Computer Science graduate bridging **product strategy, UI/UX design, and production engineering** — building design-driven web & SaaS platforms, cross-platform mobile apps, scalable REST APIs, and automated trading systems.
+I'm **RANZDHIKA (RANZEIN)**, a **Software Developer**, **UI Engineer**, and **UI/UX Designer** with a deep passion for creating beautiful and functional user experiences. 🚀 I'm a **Computer Science graduate from Telkom University** 🎓📚, currently building innovative web, SaaS, and mobile products as **UI Engineer @syaamilgroup** and **VP of Product Design @abbasidcorp** in Bandung, Indonesia.
 
-* 🏢 Currently **UI Engineer @syaamilgroup** & **VP of Product Design @abbasidcorp**
-* 📍 Based in **Bandung, Indonesia**
-* 🎨 Passionate about design systems, micro-interactions, clean architecture, and turning Figma concepts into fast production interfaces
-* 📲 Sharing UI/UX design & frontend engineering insights on [Instagram](https://instagram.com/ranzdhika) and design explorations on [Behance](https://www.behance.net/ranzein) & [Dribbble](https://dribbble.com/RANZEIN)
+* 🎨 **UI/UX Designer & UI Engineer** — crafting clean design systems, dashboards, & interactive interfaces
+* 💻 **Full-Stack Web & SaaS Developer** — React, Next.js, TypeScript, Laravel, Go, & Python
+* 📱 **Mobile App Developer** — building cross-platform apps with Flutter & Native Android (Kotlin)
+* 🤖 **Algorithmic Trading Enthusiast** — developing MQL5 Expert Advisors for MetaTrader 5
+* ♥️ Passionate about exploring new places
+* 💁🏻 Sharing insights, apps, and tips on UI/UX Design and Frontend Development on [Instagram](https://instagram.com/ranzdhika)
 
 <br/>
 
