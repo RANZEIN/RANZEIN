@@ -5,6 +5,13 @@
 
 <br/>
 
+<!-- Bento About & Focus -->
+<div align="center">
+  <img src="./assets/about-card.svg?v=1" width="100%" alt="About RANZDHIKA &amp; What I Build"/>
+</div>
+
+<br/>
+
 <!-- Socials -->
 <div align="center">
   <a href="https://instagram.com/ranzdhika"><img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram"/></a>
@@ -12,13 +19,6 @@
   <a href="https://www.behance.net/ranzein"><img src="https://img.shields.io/badge/Behance-111827?style=flat-square&logo=behance&logoColor=1769FF" alt="Behance"/></a>
   <a href="https://dribbble.com/RANZEIN"><img src="https://img.shields.io/badge/Dribbble-111827?style=flat-square&logo=dribbble&logoColor=EA4C89" alt="Dribbble"/></a>
   <a href="mailto:ranzdhika@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/></a>
-</div>
-
-<br/>
-
-<!-- Bento About & Focus -->
-<div align="center">
-  <img src="./assets/about-card.svg?v=1" width="100%" alt="About RANZDHIKA &amp; What I Build"/>
 </div>
 
 <br/>
