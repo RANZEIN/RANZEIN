@@ -6,7 +6,7 @@
 ### Hi there 👋🏻
 
 # 🧑‍💻 About Me
-I'm **RANZEIN** (Muhammad Andhika Rahmani) — a **UI/UX Designer**, **Full-Stack Web Developer**, and **Mobile App Developer**. 🚀 I'm a Computer Science graduate 📚 passionate about crafting clean architectures, responsive interfaces, scalable REST APIs, and cross-platform mobile apps.
+I'm **RANZEIN** — a **UI/UX Designer**, **Full-Stack Web Developer**, and **Mobile App Developer**. 🚀 I'm a Computer Science graduate 📚 passionate about crafting clean architectures, responsive interfaces, scalable REST APIs, and cross-platform mobile apps.
 
 * 🎨 **UI/UX Designer & Frontend Developer** — React, Next.js, TypeScript, TanStack, Tailwind CSS, & Framer Motion
 * 📱 **Mobile App Developer** — Flutter (Dart / BLoC) & Native Android (Kotlin)
