@@ -66,15 +66,6 @@ I'm **RANZEIN** — a **UI/UX Designer**, **Full-Stack Web Developer**, and **Mo
 
 ---
 
-# 🚀 Featured Public Projects
-* 📊 **[typescript-analytics-dashboard-v1](https://github.com/RANZEIN/typescript-analytics-dashboard-v1)** — Modern workflow & automation analytics dashboard (TypeScript, React 19, TanStack Start, Tailwind CSS v4, Recharts)
-* 📖 **[react-gongaji-landingpage](https://github.com/RANZEIN/react-gongaji-landingpage)** — Official Gongaji ecosystem landing page (React 18, TypeScript, Vite, Tailwind CSS v4)
-* ⚙️ **[laravel-smart-inventory-backend-master](https://github.com/RANZEIN/laravel-smart-inventory-backend-master)** — Multi-role inventory management backend with Laravel + Flask EOQ/ROP forecasting
-* 🎓 **[Kotlin-Lets-Do-It-MobileApp](https://github.com/RANZEIN/Kotlin-Lets-Do-It-MobileApp)** — Android Daily Student Planner app built with Kotlin
-* 🍔 **[flutter-foodstore-project-app-main](https://github.com/RANZEIN/flutter-foodstore-project-app-main)** — Modern Flutter mobile food store app
-
----
-
 # Reach me via 👇🏻
 
 <div align="center">
