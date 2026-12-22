@@ -16,7 +16,14 @@
 
 <br/>
 
+### 👋 About Me
+
 > Computer Science graduate bridging **product strategy, UI/UX design, and production engineering** — building design-driven web & SaaS platforms, cross-platform mobile apps, scalable REST APIs, and automated trading systems.
+
+* 🏢 Currently **UI Engineer @syaamilgroup** & **VP of Product Design @abbasidcorp**
+* 📍 Based in **Bandung, Indonesia**
+* 🎨 Passionate about design systems, micro-interactions, clean architecture, and turning Figma concepts into fast production interfaces
+* 📲 Sharing UI/UX design & frontend engineering insights on [Instagram](https://instagram.com/ranzdhika) and design explorations on [Behance](https://www.behance.net/ranzein) & [Dribbble](https://dribbble.com/RANZEIN)
 
 <br/>
 
