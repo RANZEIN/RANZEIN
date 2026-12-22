@@ -1,6 +1,6 @@
 <!-- Banner -->
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="RANZDHIKA — UI Engineer &amp; VP of Product"/>
+  <img src="./assets/banner.svg" width="100%" alt="RANZDHIKA — UI Engineer &amp; VP of Product Design"/>
 </div>
 
 <br/>
