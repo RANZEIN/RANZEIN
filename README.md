@@ -42,18 +42,9 @@
 
 <br/>
 
-### 🏢 Organizations &amp; Ecosystems
-
+<!-- Organizations Bento Card -->
 <div align="center">
-
-| Organization | Focus | Core Stack |
-| :--- | :--- | :--- |
-| **[Gongaji-Apps](https://github.com/Gongaji-Apps)** | Islamic Learning &amp; Community Ecosystem | `Flutter` `Go` `Next.js` `React` `Laravel` |
-| **[ZEINZY](https://github.com/ZEINZY)** | Multi-Product SaaS Digital Platform | `Next.js` `Laravel 11` `FilamentPHP` `Node.js` |
-| **[nexus-score-apps](https://github.com/nexus-score-apps)** | Esports Scoring &amp; Team Platform | `Laravel` `Flutter` `Sanctum` |
-| **[attendify-apps](https://github.com/attendify-apps)** | Attendance Management System | `Laravel` `Flutter` |
-| **[tawafly-apps](https://github.com/tawafly-apps)** | Travel &amp; Umrah Digital Platform | `Laravel` `React` `Python` |
-
+  <img src="./assets/orgs-card.svg?v=1" width="100%" alt="Organizations &amp; Ecosystems"/>
 </div>
 
 <br/>
